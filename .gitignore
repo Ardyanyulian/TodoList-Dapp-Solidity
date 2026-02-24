@@ -1,0 +1,68 @@
+# --- Foundry / Smart Contracts ---
+# Compiler artifacts and cache
+out/
+cache/
+artifacts/
+lib/
+# Ignore development broadcast logs but keep production ones
+# (Common practice to avoid bloating repo with local anvil tests)
+broadcast/*
+!/broadcast
+/broadcast/*/31337/
+/broadcast/**/dry-run/
+
+# Foundry dependencies (Managed via forge install)
+# Optional: Uncomment 'lib/' if you want users to run 'forge install' themselves
+# lib/
+
+
+# --- Frontend (Next.js / Node) ---
+# Dependencies
+frontend/node_modules/
+frontend/.pnp
+frontend/.pnp.*
+frontend/.yarn/*
+!frontend/.yarn/patches
+!frontend/.yarn/plugins
+!frontend/.yarn/releases
+!frontend/.yarn/versions
+
+# Next.js build output and production builds
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Vercel deployments
+frontend/.vercel/
+
+# TypeScript
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+
+
+# --- Security & Environment ---
+# Strictly ignore all environment files containing Private Keys or API Keys
+.env
+.env.*
+frontend/.env
+frontend/.env.*
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Key files
+*.pem
+
+
+# --- Debug & Logs ---
+# Debug logs from various package managers
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+frontend/npm-debug.log*
+
+# System files
+.DS_Store
+Thumbs.db
