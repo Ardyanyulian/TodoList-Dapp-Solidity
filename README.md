@@ -1,6 +1,6 @@
 # Decentralized To-Do List dApp
 
-[Versi Bahasa Indonesia](./README_ID.md) | [Live Demo]()
+[Versi Bahasa Indonesia](./README_ID.md) | [Live Demo](https://todo-list-dapp-solidity.vercel.app/)
 
 A fullstack Web3 project designed for practicing Solidity development, frontend integration, and secure deployment. This repository is structured as a monorepo with Foundry at the root for smart contract management and Next.js in the `frontend/` directory for the user interface.
 
