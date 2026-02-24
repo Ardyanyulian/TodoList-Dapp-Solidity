@@ -1,6 +1,6 @@
 # Decentralized To-Do List dApp (Bahasa Indonesia)
 
-[English Version](./README.md) | [Live Demo]()
+[English Version](./README.md) | [Live Demo](https://todo-list-dapp-solidity.vercel.app/)
 
 Proyek Web3 fullstack yang dirancang untuk melatih pengembangan Solidity, integrasi frontend, dan deployment yang aman. Repositori ini terstruktur sebagai monorepo dengan Foundry di root untuk manajemen smart contract dan direktori `frontend/` untuk antarmuka pengguna menggunakan Next.js.
 
